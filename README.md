@@ -1,6 +1,7 @@
 # INSTALLING AND STARTING THIS REPO
 #
 In any terminal with git package installed
+
 git clone https://github.com/WozyMarty/Ponto-Turistico.
 
 cd "guia-turistico-app"
