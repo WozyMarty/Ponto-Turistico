@@ -28,7 +28,7 @@ const PONTOS_FALLBACK = [
     horario: 'Ter–Dom 06h–20h',
     entrada: 'Gratuita',
     imagem:
-      'https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Curitiba_Jardim_Botanico.jpg/800px-Curitiba_Jardim_Botanico.jpg',
+      'https://picsum.photos/seed/jardim/800/400',
     destaque: true,
   },
   {
@@ -42,7 +42,7 @@ const PONTOS_FALLBACK = [
     horario: 'Ter–Dom 09h–18h',
     entrada: 'Gratuita (eventos pagos)',
     imagem:
-      'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Opera_de_Arame_Curitiba.jpg/800px-Opera_de_Arame_Curitiba.jpg',
+      'https://picsum.photos/seed/opera/800/400',
     destaque: true,
   },
   {
@@ -56,7 +56,7 @@ const PONTOS_FALLBACK = [
     horario: 'Ter–Dom 10h–18h',
     entrada: 'R$ 20 (meia R$ 10)',
     imagem:
-      'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/MON_Curitiba.jpg/800px-MON_Curitiba.jpg',
+      'https://picsum.photos/seed/mon/800/400',
     destaque: false,
   },
   {
@@ -70,7 +70,7 @@ const PONTOS_FALLBACK = [
     horario: 'Diário 06h–21h',
     entrada: 'Gratuita',
     imagem:
-      'https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Parque_Tangu%C3%A1_-_Curitiba.jpg/800px-Parque_Tangu%C3%A1_-_Curitiba.jpg',
+      'https://picsum.photos/seed/tangua/800/400',
     destaque: false,
   },
   {
@@ -84,7 +84,7 @@ const PONTOS_FALLBACK = [
     horario: 'Feira: Dom 09h–14h',
     entrada: 'Gratuita',
     imagem:
-      'https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Largo_da_Ordem_-_Curitiba.jpg/800px-Largo_da_Ordem_-_Curitiba.jpg',
+      'https://picsum.photos/seed/largo/800/400',
     destaque: false,
   },
   {
@@ -98,7 +98,7 @@ const PONTOS_FALLBACK = [
     horario: 'Diário 06h–22h',
     entrada: 'Gratuita',
     imagem:
-      'https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Parque_Barigui_-_Curitiba_-_Paran%C3%A1.jpg/800px-Parque_Barigui_-_Curitiba_-_Paran%C3%A1.jpg',
+      'https://picsum.photos/seed/barigui/800/400',
     destaque: false,
   },
   {
@@ -112,7 +112,7 @@ const PONTOS_FALLBACK = [
     horario: 'Ter–Dom 10h–19h',
     entrada: 'R$ 6',
     imagem:
-      'https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Torre_Panoramica_Curitiba.jpg/800px-Torre_Panoramica_Curitiba.jpg',
+      'https://picsum.photos/seed/torre/800/400',
     destaque: false,
   },
 ];

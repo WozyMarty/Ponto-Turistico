@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import {
   View,
   Text,
@@ -6,6 +6,9 @@ import {
   StyleSheet,
   TouchableOpacity,
 } from 'react-native';
+
+import { Ionicons } from '@expo/vector-icons'; // <--- Importe Ionicons
+import { useFavorites } from '../context/FavoritesContext'; // <--- Importe useFavorites
 
 // ──────────────────────────────────────────────────────────────────
 //  PontoTuristicoCard
@@ -58,6 +61,7 @@ export default function PontoTuristicoCard({
   onPress    = null,
 }) {
   const corCategoria = CATEGORIA_CORES[categoria] ?? '#2D6A4F';
+  const [imageError, setImageError] = useState(false);
 
   return (
     <TouchableOpacity
@@ -67,11 +71,12 @@ export default function PontoTuristicoCard({
       disabled={!onPress}
     >
       {/* Imagem */}
-      {imagem ? (
+      {imagem && !imageError ? (
         <Image
           source={{ uri: imagem }}
           style={styles.imagem}
           resizeMode="cover"
+          onError={() => setImageError(true)}
         />
       ) : (
         <View style={[styles.imagem, styles.imagemPlaceholder]}>
